@@ -1,0 +1,23 @@
+.scene-blocks {
+  position: relative;
+  height: 18px;
+  margin-top: 2px;
+  overflow: hidden;
+}
+
+.scene-block {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.scene-block:hover {
+  opacity: 0.8;
+}
+
+.scene-block-bar {
+  width: 2px;
+  height: 100%;
+}

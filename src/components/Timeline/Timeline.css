@@ -1,0 +1,35 @@
+.timeline {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+}
+
+.timeline-top {
+  padding: 12px 20px 0;
+  flex-shrink: 0;
+}
+
+.timeline-canvas-region {
+  padding: 12px 20px 0;
+  flex-shrink: 0;
+}
+
+.timeline-panel {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.timeline-panel-left {
+  width: 40%;
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+}
+
+.timeline-panel-right {
+  flex: 1;
+  overflow-y: auto;
+}

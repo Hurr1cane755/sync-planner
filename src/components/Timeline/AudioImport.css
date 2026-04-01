@@ -1,0 +1,25 @@
+.audio-import {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  height: 32px;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.audio-import:hover,
+.audio-import--dragging {
+  border-color: var(--border-hover);
+}
+
+.audio-import-label {
+  font-size: 10px;
+  color: var(--text-2);
+  letter-spacing: 0.08em;
+  user-select: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

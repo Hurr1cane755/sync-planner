@@ -1,0 +1,22 @@
+.time-scale {
+  position: relative;
+  height: 20px;
+  margin-top: 4px;
+}
+
+.time-scale-label {
+  position: absolute;
+  transform: translateX(-50%);
+  font-size: 10px;
+  color: var(--text-2);
+  user-select: none;
+  white-space: nowrap;
+}
+
+.time-scale-label:first-child {
+  transform: translateX(0);
+}
+
+.time-scale-label:last-child {
+  transform: translateX(-100%);
+}
