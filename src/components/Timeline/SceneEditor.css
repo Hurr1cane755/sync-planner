@@ -1,0 +1,97 @@
+.scene-editor {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.scene-editor--empty {
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.scene-editor-placeholder {
+  font-size: 10px;
+  color: var(--text-3);
+  letter-spacing: 0.08em;
+}
+
+.scene-editor-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.scene-editor-bar {
+  width: 2px;
+  height: 20px;
+  flex-shrink: 0;
+  border-radius: 1px;
+}
+
+.scene-editor-title {
+  flex: 1;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  padding: 4px 0;
+  font-size: 20px;
+  color: var(--text-1);
+}
+
+.scene-editor-title:focus {
+  border-bottom-color: var(--border-hover);
+}
+
+.scene-editor-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.scene-editor-desc {
+  font-size: 12px;
+  color: var(--text-1);
+  min-height: 52px;
+}
+
+.scene-editor-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.scene-editor-label {
+  font-size: 10px;
+  color: var(--text-2);
+  letter-spacing: 0.08em;
+}
+
+.scene-editor-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.scene-tag {
+  padding: 3px 8px;
+  font-size: 10px;
+  color: var(--text-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  letter-spacing: 0.04em;
+  transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+}
+
+.scene-tag:hover {
+  border-color: var(--border-hover);
+  color: var(--text-1);
+}
+
+.scene-tag--active {
+  border-color: var(--scene-hue);
+  background-color: var(--scene-hue-dim);
+  color: var(--text-1);
+}
